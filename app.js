@@ -6,6 +6,8 @@ const countryRoutes = require('./routes/countries');
 const statusRoutes = require('./routes/status');
 
 const app = express();
+const path = require('path');
+
 
 app.use(cors());
 app.use(express.json());

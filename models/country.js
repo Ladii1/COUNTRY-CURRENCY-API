@@ -53,7 +53,6 @@ class Country {
     });
   }
 
-  // Create or update country
   static async upsert(countryData) {
     const query = `
       INSERT INTO countries 
@@ -89,7 +88,6 @@ class Country {
     });
   }
 
-  // Delete country by name
   static async deleteByName(name) {
     return new Promise((resolve, reject) => {
       db.query(
@@ -103,7 +101,6 @@ class Country {
     });
   }
 
-  // Get total count and last refresh
   static async getStatus() {
     return new Promise((resolve, reject) => {
       db.query(

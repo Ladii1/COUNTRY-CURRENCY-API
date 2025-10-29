@@ -9,3 +9,11 @@ cache/
 *test-summary.png
 *leapcell.toml
 .leapcellignore
+*test-aiven-connection.js
+*test-aiven-full.js
+*test-connection.js
+*check-table.js
+*create-table.js
+*debug-aiven.js
+
+
